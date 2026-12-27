@@ -119,6 +119,7 @@ input.onButtonPressed(Button.AB, function () {
 Jetzt bist du wieder der Roboter-Tester!
 
 Überprüfe alle Funktionen:
+Starte dazu den Simulator neu (🔄)
 
 - Beim Start leuchtet das Licht weiß.
 - Taste A schaltet auf Rot.
