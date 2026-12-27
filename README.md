@@ -1,6 +1,7 @@
 
-#TPBot Robotics Lab
-#Willkommen im TPBot Robotics Lab!
+## TPBot Robotics Lab
+
+### Willkommen im TPBot Robotics Lab!
 <img src="picture/TPBot.png" alt="TPBot" width="200" align="right">
 
 Lerne Schritt für Schritt, deinen Roboter mit dem
