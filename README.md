@@ -48,6 +48,18 @@ Motorsteuerung und Geschwindigkeit
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-erste-fahrt)
 
 ---
+### 04 – Richtungswechsel
+<img src="picture/04_Fahren_geradeaus_Linksrum_Rechtsrum_Drehen.png" alt="TPBot" width="300" align="right">
+Bringe deinem Roboter das Kurvenfahren bei!
+
+- Unterschiedliche Motorgeschwindigkeiten
+- Linkskurven und Rechtskurven
+- Drehen auf der Stelle
+- Kurvenradien verändern
+<br clear="right"/>
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-richtungswechsel)
+---
 
 ## Projekt bearbeiten
 
