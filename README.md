@@ -19,6 +19,14 @@ Erwecke deinen Roboter zum Leben!
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-basics)
 
+## Lichtsteuerung am TPBot
+
+Bringe deinen Roboter zum Leuchten!
+
+RGB-Scheinwerfer und Farben
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-lichtsteuerung)
+
 ---
 
 ## Projekt bearbeiten
