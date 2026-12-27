@@ -29,13 +29,21 @@ RGB-Scheinwerfer und Farben
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-lichtsteuerung)
 
----
+## Fahren mit dem TPBot
 
+### 03 – Erste Fahrt
+
+Bringe deinen Roboter ins Rollen!
+
+Motorsteuerung und Geschwindigkeit
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-erste-fahrt)
+
+---
 ## Projekt bearbeiten
 
 - [MakeCode-Editor öffnen](https://makecode.microbit.org/)
 - [GitHub-Repository öffnen](https://github.com/MicroBit-Robotics-Lab/TPBot)
-
 ---
 
 #### Metadaten (verwendet für Suche, Rendering)
