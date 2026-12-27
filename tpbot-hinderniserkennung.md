@@ -8,6 +8,16 @@
 ### Willkommen @showdialog
 
 👀 Willkommen zu deiner fünften Mission!
+💡 Tipp:
+
+Wenn du einmal nicht weiterkommst,
+klicke auf die Glühbirne.
+
+Dort findest du eine passende Vorlage
+für deine Programmierblöcke.
+
+Versuche aber immer zuerst,
+die Aufgabe selbstständig zu lösen.
 
 Dein Roboter kann bereits fahren,
 Kurven machen und seine Beleuchtung steuern.
@@ -311,10 +321,13 @@ drei verschiedene Situationen:
 - Ansonsten:
   Mindestens 20 Zentimeter Abstand gemessen.
 
-So sollte dein vollständiger Programmierblock
-jetzt aussehen:
+💡 Überprüfe dein Programm!
 
-![Vollständiger Programmierblock zur Hinderniserkennung](https://microbit-robotics-lab.github.io/TPBot/picture/05_Schritt_5_Logik.png)
+Klicke auf die Glühbirne, um dir
+die Musterlösung anzusehen.
+
+Vergleiche deine Programmierblöcke
+mit der angezeigten Vorlage.
 
 
 ```blocks
