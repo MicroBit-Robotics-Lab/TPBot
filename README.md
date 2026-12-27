@@ -1,6 +1,6 @@
 
-# 🤖 TPBot Robotics Lab
-
+#TPBot Robotics Lab
+<img src="picture/TPBot.png" alt="TPBot" width="300" align="right">
 Willkommen im TPBot Robotics Lab!
 
 Lerne Schritt für Schritt, deinen Roboter mit dem
@@ -16,6 +16,7 @@ Erwecke deinen Roboter zum Leben!
 - Symbole und Texte anzeigen
 - Auf Tastendrücke reagieren
 - Eigene LED-Symbole erstellen
+<br clear="right"/>
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-basics)
 
