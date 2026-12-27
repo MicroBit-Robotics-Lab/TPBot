@@ -24,7 +24,7 @@ Erwecke deinen Roboter zum Leben!
 ## Lichtsteuerung am TPBot
 
 ### 02 – Lichtsteuerung
-<img src="picture/01_Lichsteuerung.png" alt="TPBot" width="200" align="right">
+<img src="picture/01_Lichsteuerung.png" alt="TPBot" width="300" align="right">
 
 Bringe deinen Roboter zum Leuchten!
 
