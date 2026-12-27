@@ -18,6 +18,7 @@ Erwecke deinen Roboter zum Leben!
 - Eigene LED-Symbole erstellen
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-basics)
+<img src="pfad/zum/bild.png" alt="TPBot" width="150" align="right">
 
 ## Lichtsteuerung am TPBot
 
@@ -26,6 +27,7 @@ Erwecke deinen Roboter zum Leben!
 Bringe deinen Roboter zum Leuchten!
 
 RGB-Scheinwerfer und Farben
+<br clear="right"/>
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-lichtsteuerung)
 
