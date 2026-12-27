@@ -138,49 +138,181 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
+
 ### Taste A+B - Ein Hindernis erkennen
 
-Jetzt soll dein Roboter den
-gespeicherten Abstand auswerten.
+Jetzt soll dein Roboter selbst
+eine Entscheidung treffen.
 
-Erstelle einen weiteren Block
-für die Tasten A+B.
+Dazu benötigt er eine Bedingung.
 
-Öffne die Kategorie **Logik**.
+**Was ist eine Bedingung?**
 
-Suche den Block für eine
-Wenn-Dann-Ansonsten-Entscheidung.
+Stell dir vor, du möchtest nach
+draußen gehen.
 
-Erweitere ihn so, dass du drei
-verschiedene Fälle unterscheiden kannst.
+- Wenn es regnet, dann ziehst du
+  eine Regenjacke an.
+- Ansonsten brauchst du keine Regenjacke.
 
-Fall 1:
+Genau so funktioniert eine Entscheidung
+in einem Computerprogramm.
 
-Wenn Abstand gleich 0 ist:
+Der Computer überprüft eine Bedingung.
 
-- Scheinwerfer ausschalten.
-- Strichmännchen anzeigen.
+Das Ergebnis kann wahr oder falsch sein.
 
-Es liegt kein gültiger Messwert vor.
+Wenn die Bedingung wahr ist,
+führt er die entsprechenden Befehle aus.
 
-Fall 2:
+**1. Erstelle deine erste Bedingung**
 
-Wenn Abstand kleiner als 20 ist:
+Öffne die Kategorie **Eingabe**.
 
-- Rote Scheinwerfer einschalten.
+Erstelle einen Block für die Tasten A+B.
+
+Öffne anschließend die Kategorie **Logik**.
+
+Suche den Block **wenn ... dann**.
+
+Ziehe ihn in den Block für die
+Tasten A+B.
+
+Du siehst hinter dem Wort **wenn**
+ein sechseckiges Feld.
+
+Hier wird die Bedingung eingesetzt.
+
+**2. Erstelle einen Vergleich**
+
+Bleibe in der Kategorie **Logik**.
+
+Suche den Vergleichsblock mit
+zwei Zahlenfeldern und einem
+Vergleichszeichen dazwischen.
+
+Du kannst verschiedene
+Vergleichszeichen auswählen:
+
+- = bedeutet gleich.
+- < bedeutet kleiner als.
+- > bedeutet größer als.
+
+Wähle das Gleichheitszeichen = aus.
+
+Ziehe den Vergleichsblock in das
+sechseckige Feld hinter **wenn**.
+
+**3. Setze deine Variable ein**
+
+Öffne die Kategorie **Variablen**.
+
+Ziehe die Variable Abstand in das
+linke Zahlenfeld des Vergleichsblocks.
+
+Trage in das rechte Zahlenfeld
+die Zahl 0 ein.
+
+Deine erste Bedingung lautet jetzt:
+
+**Wenn Abstand gleich 0 ist, dann ...**
+
+Was soll dein Roboter in diesem Fall tun?
+
+Öffne die Kategorie **TPBot**.
+
+Füge den Block für die Scheinwerferfarbe
+in den Bereich **dann** ein.
+
+Wähle die Farbe Schwarz.
+
+Öffne die Kategorie **Grundlagen**.
+
+Füge den Block **zeige Symbol** hinzu.
+
+Wähle das Strichmännchen aus.
+
+Damit hast du deine erste
+logische Entscheidung programmiert!
+
+**4. Füge eine weitere Bedingung hinzu**
+
+Am Wenn-Dann-Block findest du
+eine kleine Schaltfläche mit einem
+Pluszeichen (+).
+
+Klicke auf dieses Pluszeichen.
+
+Damit kannst du weitere Bedingungen
+oder einen Ansonsten-Bereich hinzufügen.
+
+Erweitere deinen Block so, dass er
+einen weiteren Bereich mit einer
+Bedingung besitzt.
+
+Öffne erneut die Kategorie **Logik**.
+
+Ziehe einen weiteren Vergleichsblock
+in das neue sechseckige Feld.
+
+Wähle diesmal das Zeichen
+kleiner als (<).
+
+Ziehe die Variable Abstand
+in das linke Zahlenfeld.
+
+Trage rechts die Zahl 20 ein.
+
+Deine zweite Bedingung lautet:
+
+**Wenn Abstand kleiner als 20 ist, dann ...**
+
+Füge folgende Befehle hinzu:
+
+- Scheinwerferfarbe Rot einstellen.
 - Trauriges Gesicht anzeigen.
 
-Das Hindernis ist zu nah!
+Dein Roboter erkennt damit,
+dass ein Hindernis zu nah ist.
 
-Fall 3:
+**5. Was passiert ansonsten?**
 
-Ansonsten:
+Jetzt fehlt noch der Fall,
+dass genügend Abstand vorhanden ist.
 
-- Grüne Scheinwerfer einschalten.
+Erweitere deinen Logikblock über
+das Pluszeichen um einen
+Ansonsten-Bereich, falls dieser
+noch nicht vorhanden ist.
+
+Dieser Bereich benötigt keine
+weitere Bedingung.
+
+Er wird ausgeführt, wenn keine
+der vorherigen Bedingungen
+erfüllt wurde.
+
+Füge dort folgende Befehle hinzu:
+
+- Scheinwerferfarbe Grün einstellen.
 - Fröhliches Gesicht anzeigen.
 
-Es wurde ein Abstand von mindestens
-20 Zentimetern gemessen.
+**6. Überprüfe deine Entscheidung**
+
+Dein Roboter unterscheidet jetzt
+drei verschiedene Situationen:
+
+- Abstand gleich 0:
+  Kein gültiger Messwert.
+
+- Abstand kleiner als 20:
+  Hindernis zu nah.
+
+- Ansonsten:
+  Mindestens 20 Zentimeter Abstand gemessen.
+
+So sollte dein vollständiger
+Programmierblock jetzt aussehen:
 
 ```blocks
 input.onButtonPressed(Button.AB, function () {
@@ -196,6 +328,12 @@ input.onButtonPressed(Button.AB, function () {
     }
 })
 ```
+
+Herzlichen Glückwunsch!
+
+Du hast deinem Roboter beigebracht,
+eine eigene Entscheidung zu treffen.
+
 
 ### Teste deine Hinderniserkennung
 
