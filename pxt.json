@@ -12,7 +12,8 @@
         "main.blocks",
         "main.ts",
         "tpbot-basics.md",
-        "tpbot-lichtsteuerung.md"
+        "tpbot-lichtsteuerung.md",
+        "tpbot-erste-fahrt.md"
     ],
     "testFiles": [
         "test.ts"
