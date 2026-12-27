@@ -38,7 +38,7 @@ RGB-Scheinwerfer und Farben
 ## Fahren mit dem TPBot
 
 ### 03 – Erste Fahrt
-<img src="picture/02_Fahren_vorwärts_rückwärts.png" alt="TPBot" width="300" align="right">
+<img src="picture/03_Fahren_vorwärts_rückwärts.png" alt="TPBot" width="300" align="right">
 
 Bringe deinen Roboter ins Rollen!
 
