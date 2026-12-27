@@ -15,7 +15,8 @@
         "tpbot-lichtsteuerung.md",
         "tpbot-erste-fahrt.md",
         "tpbot-richtungswechsel.md",
-        "tpbot-hinderniserkennung.md"
+        "tpbot-hinderniserkennung.md",
+        "tpbot-autonomes-fahren.md"
     ],
     "testFiles": [
         "test.ts"
