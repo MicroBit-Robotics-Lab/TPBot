@@ -11,7 +11,8 @@
         "README.md",
         "main.blocks",
         "main.ts",
-        "tpbot-basics.md"
+        "tpbot-basics.md",
+        "tpbot-lichtsteuerung.md"
     ],
     "testFiles": [
         "test.ts"
