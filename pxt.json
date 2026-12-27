@@ -11,6 +11,7 @@
         "README.md",
         "main.blocks",
         "main.ts"
+        "tpbot-basics.md"
     ],
     "testFiles": [
         "test.ts"
@@ -24,4 +25,5 @@
         "microbit"
     ],
     "preferredEditor": "blocksprj"
+    
 }
