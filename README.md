@@ -93,6 +93,24 @@ Bringe deinem Roboter das Sehen bei!
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-hinderniserkennung)
 
 ---
+### 06 – Autonomes Fahren
+
+<img src="picture/06_Autonomes_Fahren.png" alt="Autonomes Fahren mit dem TPBot" width="300" align="right">
+
+Dein Roboter lernt selbstständig zu fahren!
+
+- Dauerschleifen
+- Wahrheitswerte
+- Automatische Entfernungsmessung
+- Hindernisse erkennen und umfahren
+- Autonome Motorsteuerung
+
+<br clear="right"/>
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-autonomes-fahren)
+
+---
+---
 
 ## Projekt bearbeiten
 
