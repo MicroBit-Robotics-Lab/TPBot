@@ -68,6 +68,27 @@ Bringe deinem Roboter das Kurvenfahren bei!
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-richtungswechsel)
 ---
 
+----
+## Sensorsteuerung am TPBot
+
+### 05 – Hinderniserkennung
+
+<img src="picture/05_Ultraschallsensor.png" alt="Funktionsweise des Ultraschallsensors" width="300" align="right">
+
+Bringe deinem Roboter das Sehen bei!
+
+- Funktionsweise des Ultraschallsensors
+- Entfernungen messen
+- Variablen kennenlernen
+- Hindernisse erkennen
+- Sensorwerte simulieren
+
+<br clear="right"/>
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-hinderniserkennung)
+
+---
+
 ## Projekt bearbeiten
 
 - [MakeCode-Editor öffnen](https://makecode.microbit.org/)
