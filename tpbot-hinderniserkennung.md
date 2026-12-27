@@ -311,8 +311,11 @@ drei verschiedene Situationen:
 - Ansonsten:
   Mindestens 20 Zentimeter Abstand gemessen.
 
-So sollte dein vollständiger
-Programmierblock jetzt aussehen:
+So sollte dein vollständiger Programmierblock
+jetzt aussehen:
+
+![Vollständiger Programmierblock zur Hinderniserkennung](https://microbit-robotics-lab.github.io/TPBot/picture/05_Schritt_5_Logik.png)
+
 
 ```blocks
 input.onButtonPressed(Button.AB, function () {
