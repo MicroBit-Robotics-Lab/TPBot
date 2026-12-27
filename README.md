@@ -73,6 +73,7 @@ Bringe deinem Roboter das Kurvenfahren bei!
 
 <br clear="right"/>
 ---
+
 ## Sensorsteuerung am TPBot
 
 ### 05 – Hinderniserkennung
