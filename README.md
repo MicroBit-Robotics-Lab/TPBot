@@ -21,6 +21,8 @@ Erwecke deinen Roboter zum Leben!
 
 ## Lichtsteuerung am TPBot
 
+### 02 – Lichtsteuerung
+
 Bringe deinen Roboter zum Leuchten!
 
 RGB-Scheinwerfer und Farben
