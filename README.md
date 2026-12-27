@@ -17,7 +17,7 @@ BBC micro:bit und Microsoft MakeCode zu programmieren.
 ### 01 – Hallo TPBot
 
 Erwecke deinen Roboter zum Leben!
-
+<img src="picture/01_LED_Symbole.png" alt="TPBot" width="300" align="right">
 - LED-Matrix kennenlernen
 - Symbole und Texte anzeigen
 - Auf Tastendrücke reagieren
