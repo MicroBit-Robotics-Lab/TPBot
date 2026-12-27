@@ -24,7 +24,7 @@ Erwecke deinen Roboter zum Leben!
 ## Lichtsteuerung am TPBot
 
 ### 02 – Lichtsteuerung
-<img src="picture/01_Lichsteuerung.png" alt="TPBot" width="300" align="right">
+<img src="picture/02_Lichsteuerung.png" alt="TPBot" width="300" align="right">
 
 Bringe deinen Roboter zum Leuchten!
 
@@ -38,10 +38,12 @@ RGB-Scheinwerfer und Farben
 ## Fahren mit dem TPBot
 
 ### 03 – Erste Fahrt
+<img src="picture/02_Fahren_vorwärts_rückwärts.png" alt="TPBot" width="300" align="right">
 
 Bringe deinen Roboter ins Rollen!
 
 Motorsteuerung und Geschwindigkeit
+<br clear="right"/>
 
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-erste-fahrt)
 
