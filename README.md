@@ -1,7 +1,7 @@
 
 #TPBot Robotics Lab
+#Willkommen im TPBot Robotics Lab!
 <img src="picture/TPBot.png" alt="TPBot" width="200" align="right">
-Willkommen im TPBot Robotics Lab!
 
 Lerne Schritt für Schritt, deinen Roboter mit dem
 BBC micro:bit und Microsoft MakeCode zu programmieren.
