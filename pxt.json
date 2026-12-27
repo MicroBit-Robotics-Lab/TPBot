@@ -13,7 +13,8 @@
         "main.ts",
         "tpbot-basics.md",
         "tpbot-lichtsteuerung.md",
-        "tpbot-erste-fahrt.md"
+        "tpbot-erste-fahrt.md",
+        "tpbot-richtungswechsel.md"
     ],
     "testFiles": [
         "test.ts"
