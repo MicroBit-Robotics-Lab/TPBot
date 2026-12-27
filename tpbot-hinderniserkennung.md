@@ -194,9 +194,9 @@ Vergleichszeichen dazwischen.
 Du kannst verschiedene
 Vergleichszeichen auswählen:
 
-- = bedeutet gleich.
-- < bedeutet kleiner als.
-- > bedeutet größer als.
+- '=' bedeutet gleich.
+- '<' bedeutet kleiner als.
+- '>' bedeutet größer als.
 
 Wähle das Gleichheitszeichen = aus.
 
@@ -347,7 +347,8 @@ unterhalb des micro:bit neu.
 - Beim Start erscheint das Strichmännchen.
 - Taste B erzeugt einen Testwert von 10 cm.
 - Auf der LED-Matrix erscheint die Zahl 10.
-- Taste A+B wertet den Testwert aus.
+- Warte, bis die Zahlenanzeige beendet ist.
+- Drücke anschließend die Tasten A+B.
 - Ein trauriges Gesicht erscheint.
 
 Mit einem echten TPBot kannst du
