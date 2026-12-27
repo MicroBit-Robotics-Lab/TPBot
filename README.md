@@ -1,6 +1,6 @@
 
 #TPBot Robotics Lab
-<img src="picture/TPBot.png" alt="TPBot" width="300" align="right">
+<img src="picture/TPBot.png" alt="TPBot" width="250" align="right">
 Willkommen im TPBot Robotics Lab!
 
 Lerne Schritt für Schritt, deinen Roboter mit dem
