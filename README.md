@@ -116,6 +116,8 @@ Dein Roboter lernt selbstständig zu fahren!
 
 - [MakeCode-Editor öffnen](https://makecode.microbit.org/)
 - [GitHub-Repository öffnen](https://github.com/MicroBit-Robotics-Lab/TPBot)
+
+- [Makecode-Tutorial-Editor öffnen](https://makecode.com/tutorial-tool)
 ---
 
 #### Metadaten (verwendet für Suche, Rendering)
