@@ -179,42 +179,35 @@ Dein Roboter fährt geradeaus.
 
 **Fall 2 - Nur der linke Sensor erkennt Schwarz**
 
-Erweitere den Logikblock über
-das Pluszeichen (+).
+Klicke zweimal auf das Pluszeichen (+)
+des inneren Wenn-Dann-Blocks.
 
-Füge einen Bereich **sonst wenn** hinzu.
+Beim ersten Klick erscheint der
+Bereich **ansonsten**.
 
-Setze dort einen weiteren
-Liniensensorblock ein.
+Beim zweiten Klick erscheint zusätzlich
+der Bereich **sonst wenn**.
 
-Wähle links einen ausgefüllten
-und rechts einen leeren Kreis.
+Lasse den Bereich **ansonsten**
+zunächst leer stehen.
 
-Stelle den linken Motor auf 0.
+Wir benötigen ihn später noch.
 
-Stelle den rechten Motor auf 40.
+Setze in den Bereich **sonst wenn**
+einen weiteren Liniensensorblock ein.
 
-Dein Roboter korrigiert seine
-Fahrtrichtung nach links.
+Klicke erneut einmal auf das Pluszeichen (+).
 
-**Fall 3 - Nur der rechte Sensor erkennt Schwarz**
+Dadurch wird ein weiterer Bereich
+**sonst wenn** hinzugefügt.
 
-Erweitere den Logikblock erneut
-um einen Bereich **sonst wenn**.
-
-Wähle diesmal links einen leeren
-und rechts einen ausgefüllten Kreis.
-
-Stelle den linken Motor auf 40.
-
-Stelle den rechten Motor auf 0.
-
-Dein Roboter korrigiert seine
-Fahrtrichtung nach rechts.
+Der Bereich **ansonsten**
+bleibt weiterhin bestehen.
 
 **Fall 4 - Die Linie wurde verloren**
 
-Ergänze einen Ansonsten-Bereich.
+Verwende jetzt den bereits vorhandenen
+Bereich **ansonsten**.
 
 Wenn keine der vorherigen Bedingungen
 erfüllt wurde, soll dein Roboter
