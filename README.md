@@ -110,6 +110,23 @@ Dein Roboter lernt selbstständig zu fahren!
 [▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-autonomes-fahren)
 
 ---
+### 07 – Linienverfolgung
+
+<img src="picture/07_Linienverfolgung.png" alt="Liniensensoren am TPBot" width="300" align="right">
+
+Bringe deinem Roboter das Spurenlesen bei!
+
+- Optische Liniensensoren
+- Schwarze und weiße Flächen erkennen
+- Vier Sensorzustände unterscheiden
+- Automatische Richtungskorrektur
+- Einer Fahrstrecke folgen
+
+<br clear="right"/>
+
+[▶ Tutorial in MakeCode starten](https://makecode.microbit.org/#tutorial:https://github.com/MicroBit-Robotics-Lab/TPBot/tpbot-linienverfolgung)
+
+---
 ---
 
 ## Projekt bearbeiten
